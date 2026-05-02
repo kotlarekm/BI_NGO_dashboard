@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "c144c447a0a607bc01ae",
+  "displayName": "Obecny rok",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

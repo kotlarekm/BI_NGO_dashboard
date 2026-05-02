@@ -1,0 +1,87 @@
+table working_dogs_foundation-dane_2026
+	lineageTag: 26816942-800a-48cc-ad92-523c0f3ff0c3
+
+	measure YoY_2026 =
+			
+			VAR MaxYear =
+			    CALCULATE(MAX('working_dogs_foundation-dane_2026'[Rok]), ALLSELECTED('working_dogs_foundation-dane_2026'))
+			VAR PrevYear = MaxYear - 1
+			VAR BeginningValue =
+			    CALCULATE(SUM('working_dogs_foundation-dane_2026'[Ekstrapolowana]), 'working_dogs_foundation-dane_2026'[Rok] = PrevYear)
+			VAR EndingValue =
+			    CALCULATE(SUM('working_dogs_foundation-dane_2026'[Ekstrapolowana]), 'working_dogs_foundation-dane_2026'[Rok] = MaxYear)
+			RETURN
+			IF(
+			    BeginningValue > 0,
+			    (EndingValue / BeginningValue)-1
+			)
+		formatString: 0
+		lineageTag: 017ca688-c206-475a-8170-6f2a2ccd456b
+
+	column Rok_input
+		dataType: string
+		lineageTag: f438e5c9-380f-4cee-9fe0-30e2becddef1
+		summarizeBy: none
+		sourceColumn: Rok_input
+
+		annotation SummarizationSetBy = Automatic
+
+	column Attribute
+		dataType: string
+		lineageTag: dd4384fe-9fed-4d2d-b75f-70c56a976762
+		summarizeBy: none
+		sourceColumn: Attribute
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: int64
+		formatString: 0
+		lineageTag: 369afc46-1573-4102-b602-155d96b6070b
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ekstrapolowana
+		dataType: double
+		lineageTag: e9466a93-b235-41a8-94ad-1ac3e23bf72f
+		summarizeBy: sum
+		sourceColumn: Ekstrapolowana
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Rok
+		dataType: int64
+		lineageTag: 787d3cb7-d067-4532-9705-6bc9d2d33943
+		summarizeBy: sum
+		sourceColumn: Rok
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition working_dogs_foundation-dane_2026 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-dane_2023-2025.xlsx"), null, true),
+				    #"working_dogs_foundation-dane_20_Sheet" = Source{[Item="working_dogs_foundation-dane_20",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"working_dogs_foundation-dane_20_Sheet", [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Rok", type any}, {"Liczba zgłoszeń do projektu #Adopsiaki", Int64.Type}, {"Rodziny objęte wsparciem w projekcie #Adopsiaki", Int64.Type}, {"Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)", type text}, {"Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych", Int64.Type}, {"Liczba placówek objętych warsztatami", Int64.Type}, {"Lokalizacje placówek, w których odbyły się warsztaty", type text}, {"Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company", Int64.Type}, {"Lokalizacje warsztatów/eventów dla firm", type text}, {"Liczba wolontariuszy w Fundacji (stan na koniec roku)", Int64.Type}, {"Obserwujący LinkedIn (stan na koniec roku)", Int64.Type}, {"Obserwujący Facebook (stan na koniec roku)", Int64.Type}, {"Obserwujący Instagram (stan na koniec roku)", Int64.Type}, {"Liczba regularnych darczyńców (stan na koniec roku)", Int64.Type}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Changed Type", each ([Rok] = 2025 or [Rok] = "do 02.2026 włącznie")),
+				    #"Removed Columns" = Table.RemoveColumns(#"Filtered Rows",{"Lokalizacje placówek, w których odbyły się warsztaty", "Lokalizacje warsztatów/eventów dla firm", "Liczba wolontariuszy w Fundacji (stan na koniec roku)", "Obserwujący LinkedIn (stan na koniec roku)", "Obserwujący Facebook (stan na koniec roku)", "Obserwujący Instagram (stan na koniec roku)", "Liczba regularnych darczyńców (stan na koniec roku)", "Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)"}),
+				    #"Unpivoted Columns" = Table.UnpivotOtherColumns(#"Removed Columns", {"Rok"}, "Attribute", "Value"),
+				    #"Added Custom" = Table.AddColumn(#"Unpivoted Columns", "Ekstrapolowana", each if [Rok] = 2025 then [Value] else [Value]*6),
+				    #"Renamed Columns" = Table.RenameColumns(#"Added Custom",{{"Rok", "Rok_input"}}),
+				    #"Added Custom1" = Table.AddColumn(#"Renamed Columns", "Rok", each if [Rok_input] = 2025 then [Rok_input] else Text.Middle([Rok_input], 6, 4)),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom1",{{"Rok", Int64.Type}, {"Ekstrapolowana", type number}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

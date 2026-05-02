@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "5f2144c787b98b3bb1b3",
+  "position": {
+    "x": 21.398176291793312,
+    "y": 462.00607902735567,
+    "z": 4000,
+    "height": 231.48936170212767,
+    "width": 263.58662613981767,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dane finansowe"
+                    }
+                  },
+                  "Property": "Kategoria szczegółowa"
+                }
+              },
+              "queryRef": "Dane finansowe.Kategoria szczegółowa",
+              "nativeQueryRef": "Kategoria szczegółowa",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,29 @@
+relationship AutoDetected_0278904c-5e97-49de-830e-175b90da08e0
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'Dane finansowe'.Rok
+	toColumn: working_dogs_foundation-dane_20.Rok
+
+relationship 3936eb61-b39c-7be8-b4c4-fac9c2a09d6b
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: working_dogs_foundation-dane_20.Rok
+	toColumn: Koszty.Rok
+
+relationship AutoDetected_1020ac66-107b-494c-993d-38b554501dd2
+	fromColumn: lokalizacje_wsparcia.Rok
+	toColumn: working_dogs_foundation-dane_20.Rok
+
+relationship fcc0d14d-b9da-8a5c-22db-71e8e57df301
+	crossFilteringBehavior: bothDirections
+	fromColumn: paramters_for_cagr.Rok
+	toColumn: working_dogs_foundation-dane_20.Rok
+
+relationship a4d2e089-7457-3ede-3826-93f09b989681
+	fromColumn: 'Dane finansowe'.'Kategoria główna'
+	toColumn: Nazwa_slicer.'Nazwa oryginalna'
+
+relationship a376105d-1ee4-8b12-8215-64a72a3f674b
+	isActive: false
+	fromColumn: working_dogs_foundation-dane_2026.Rok
+	toColumn: working_dogs_foundation-dane_20.Rok
+

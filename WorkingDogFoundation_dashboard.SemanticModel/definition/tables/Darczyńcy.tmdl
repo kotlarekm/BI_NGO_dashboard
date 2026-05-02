@@ -1,0 +1,44 @@
+table Darczyńcy
+	lineageTag: c6037750-08c2-4083-a4ed-ed3a2dd60056
+
+	column id_darczyncy
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e22f19b-f208-476b-9dbe-3710d29833f3
+		summarizeBy: sum
+		sourceColumn: id_darczyncy
+
+		annotation SummarizationSetBy = Automatic
+
+	column wysokosc_wplaty
+		dataType: int64
+		formatString: 0
+		lineageTag: a8c10a92-3b69-4d76-8549-238442ef3529
+		summarizeBy: sum
+		sourceColumn: wysokosc_wplaty
+
+		annotation SummarizationSetBy = Automatic
+
+	column sposob_platnosci
+		dataType: string
+		lineageTag: 1460d4f4-58dc-4873-ae74-1aebe6eb753e
+		summarizeBy: none
+		sourceColumn: sposob_platnosci
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Darczyńcy = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-darczyncy_cykliczni.xlsx"), null, false),
+				    Arkusz1_sheet = Source{[Item="Arkusz1",Kind="Sheet"]}[Data],
+				    FilterNullAndWhitespace = each List.Select(_, each _ <> null and (not (_ is text) or Text.Trim(_) <> "")),
+				    #"Removed Bottom Rows" = Table.RemoveLastN(Arkusz1_sheet, each try List.IsEmpty(List.Skip(FilterNullAndWhitespace(Record.FieldValues(_)), 1)) otherwise false),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Removed Bottom Rows", [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"id_darczyncy", Int64.Type}, {"wysokosc_wplaty", Int64.Type}, {"sposob_platnosci", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

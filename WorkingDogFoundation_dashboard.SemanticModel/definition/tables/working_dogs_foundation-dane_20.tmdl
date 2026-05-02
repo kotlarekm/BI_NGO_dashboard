@@ -1,0 +1,181 @@
+table working_dogs_foundation-dane_20
+	lineageTag: 435e0b3e-9538-49ae-af2e-658c0ae1be6c
+
+	measure CAGR_Dzieci = ```
+			
+			VAR MinYear =
+			    CALCULATE(MIN('working_dogs_foundation-dane_20'[Rok]), ALLSELECTED('working_dogs_foundation-dane_20'))
+			VAR MaxYear =
+			    CALCULATE(MAX('working_dogs_foundation-dane_20'[Rok]), ALLSELECTED('working_dogs_foundation-dane_20'))
+			VAR BeginningValue =
+			    CALCULATE(
+			        SUM('working_dogs_foundation-dane_20'[Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych]),
+			        'working_dogs_foundation-dane_20'[Rok] = MinYear
+			    )
+			VAR EndingValue =
+			    CALCULATE(
+			        SUM('working_dogs_foundation-dane_20'[Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych]),
+			        'working_dogs_foundation-dane_20'[Rok] = MaxYear
+			    )
+			VAR Years = MaxYear - MinYear
+			RETURN
+			IF(
+			    BeginningValue > 0 && Years > 0,
+			    (EndingValue / BeginningValue) ^ (1 / Years) - 1
+			)
+			
+			```
+		lineageTag: 983a764c-7c70-4083-8e14-0b0ff53aef10
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Rok
+		dataType: string
+		lineageTag: d5da2d84-451a-4912-a0cb-9c0dfd6d10a8
+		summarizeBy: none
+		sourceColumn: Rok
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Liczba zgłoszeń do projektu #Adopsiaki'
+		dataType: int64
+		formatString: 0
+		lineageTag: 07540567-931f-4962-9be1-5870db27d04a
+		summarizeBy: sum
+		sourceColumn: Liczba zgłoszeń do projektu #Adopsiaki
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Rodziny objęte wsparciem w projekcie #Adopsiaki'
+		dataType: int64
+		formatString: 0
+		lineageTag: 59df2bc5-59a7-4e0e-994d-ed5070629e37
+		summarizeBy: sum
+		sourceColumn: Rodziny objęte wsparciem w projekcie #Adopsiaki
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)'
+		dataType: string
+		lineageTag: 5d97b994-0825-497c-9cb0-8226922df10e
+		summarizeBy: none
+		sourceColumn: Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych'
+		dataType: int64
+		formatString: 0
+		lineageTag: da7cb5c1-8621-45c0-8bda-f139e0c719c2
+		summarizeBy: sum
+		sourceColumn: Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Liczba placówek objętych warsztatami'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7bea39b5-bb43-4ead-ab46-d61d069bbe69
+		summarizeBy: sum
+		sourceColumn: Liczba placówek objętych warsztatami
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lokalizacje placówek, w których odbyły się warsztaty'
+		dataType: string
+		lineageTag: b80f4f62-6f8b-4ffe-946f-0585406aedbb
+		summarizeBy: none
+		sourceColumn: Lokalizacje placówek, w których odbyły się warsztaty
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company'
+		dataType: int64
+		formatString: 0
+		lineageTag: b2c57095-3702-41ed-bcc8-395470447eb1
+		summarizeBy: sum
+		sourceColumn: Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Lokalizacje warsztatów/eventów dla firm'
+		dataType: string
+		lineageTag: fc78a21e-825c-4a72-805b-d73856095624
+		summarizeBy: none
+		sourceColumn: Lokalizacje warsztatów/eventów dla firm
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Liczba wolontariuszy w Fundacji (stan na koniec roku)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 06e80bcf-c6a7-4ea9-bfb3-319db7e5a70d
+		summarizeBy: sum
+		sourceColumn: Liczba wolontariuszy w Fundacji (stan na koniec roku)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Obserwujący LinkedIn (stan na koniec roku)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c7afb52-d2fc-4438-9e9e-959916d86fdb
+		summarizeBy: sum
+		sourceColumn: Obserwujący LinkedIn (stan na koniec roku)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Obserwujący Facebook (stan na koniec roku)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 82bb8bd1-0cd1-42ca-9927-42ec832759c1
+		summarizeBy: sum
+		sourceColumn: Obserwujący Facebook (stan na koniec roku)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Obserwuj&#261;cy Instagram (stan na koniec roku)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ae072a6-b1a6-496b-adbe-4941c675e2e3
+		summarizeBy: sum
+		sourceColumn: Obserwuj&#261;cy Instagram (stan na koniec roku)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Liczba regularnych darczyńców (stan na koniec roku)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 32789370-7e98-444f-b4ba-fb1c58f82a72
+		summarizeBy: sum
+		sourceColumn: Liczba regularnych darczyńców (stan na koniec roku)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Miejsca objęte warsztatami'
+		dataType: int64
+		lineageTag: 254cf899-0020-4c71-afe4-146ac916b7e1
+		summarizeBy: sum
+		sourceColumn: Miejsca objęte warsztatami
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition working_dogs_foundation-dane_20 = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-dane_2023-2025.xlsx"), null, true),
+				    #"working_dogs_foundation-dane_20_Sheet" = Source{[Item="working_dogs_foundation-dane_20",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"working_dogs_foundation-dane_20_Sheet", [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Rok", type any}, {"Liczba zgłoszeń do projektu #Adopsiaki", Int64.Type}, {"Rodziny objęte wsparciem w projekcie #Adopsiaki", Int64.Type}, {"Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)", type text}, {"Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych", Int64.Type}, {"Liczba placówek objętych warsztatami", Int64.Type}, {"Lokalizacje placówek, w których odbyły się warsztaty", type text}, {"Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company", Int64.Type}, {"Lokalizacje warsztatów/eventów dla firm", type text}, {"Liczba wolontariuszy w Fundacji (stan na koniec roku)", Int64.Type}, {"Obserwujący LinkedIn (stan na koniec roku)", Int64.Type}, {"Obserwujący Facebook (stan na koniec roku)", Int64.Type}, {"Obserwujący Instagram (stan na koniec roku)", Int64.Type}, {"Liczba regularnych darczyńców (stan na koniec roku)", Int64.Type}}),
+				    #"Added Custom" = Table.AddColumn(#"Changed Type", "Miejsca objęte warsztatami", each [Liczba placówek objętych warsztatami]+[#"Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company"]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom",{{"Miejsca objęte warsztatami", Int64.Type}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type1",{{"Obserwujący Instagram (stan na koniec roku)", "Obserwuj&#261;cy Instagram (stan na koniec roku)"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

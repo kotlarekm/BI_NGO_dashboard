@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "3a3f1b4f0e82eb51b864",
+  "position": {
+    "x": 894.44444444444446,
+    "y": 202.22222222222223,
+    "z": 16000,
+    "height": 123.33333333333333,
+    "width": 385.55555555555554,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "🐶Polecam wszystkim współpracę z Fundacją, zarówno w ramach akcji Adopsiaki, jak i na innych płaszczyznach- organizując szkolenie w firmie czy warsztaty dla dzieci. I oczywiście zachęcam do jej wspierania, robi kawał dobrej roboty! 💪🏻",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

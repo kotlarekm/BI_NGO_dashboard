@@ -1,0 +1,90 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "4779b38ea1d2a09c0dca",
+  "position": {
+    "x": 654.67193675889325,
+    "y": 122.43478260869566,
+    "z": 7000,
+    "height": 102.19762845849803,
+    "width": 271.17786561264825,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "kpi",
+    "query": {
+      "queryState": {
+        "Indicator": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dane finansowe"
+                    }
+                  },
+                  "Property": "CAGR_money"
+                }
+              },
+              "queryRef": "Dane finansowe.CAGR_money",
+              "nativeQueryRef": "CAGR_money",
+              "format": "0.00%;-0.00%;0.00%"
+            }
+          ]
+        },
+        "TrendLine": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dane finansowe"
+                    }
+                  },
+                  "Property": "Rok"
+                }
+              },
+              "queryRef": "Dane finansowe.Rok",
+              "nativeQueryRef": "Rok"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "paramters_for_cagr"
+                  }
+                },
+                "Property": "CAGR"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Przychody fundacji  - coroczny wzrost'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "6cf9ee763e383c9bad5c",
+  "position": {
+    "x": 972.395256916996,
+    "y": 236.77470355731225,
+    "z": 8000,
+    "height": 379.44664031620556,
+    "width": 270,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "working_dogs_foundation-dane_20"
+                    }
+                  },
+                  "Property": "Rok"
+                }
+              },
+              "queryRef": "working_dogs_foundation-dane_20.Rok",
+              "nativeQueryRef": "Count of Rok",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "working_dogs_foundation-dane_20"
+                        }
+                      },
+                      "Property": "Liczba regularnych darczyńców (stan na koniec roku)"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(working_dogs_foundation-dane_20.Liczba regularnych darczyńców (stan na koniec roku))",
+              "nativeQueryRef": "Liczba regularnych darczyńców (stan na koniec roku)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "working_dogs_foundation-dane_20"
+                  }
+                },
+                "Property": "Rok"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "valueAxis": [
+        {
+          "properties": {
+            "titleText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Regularni darczyńcy'"
+                }
+              }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualTooltip": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Liczba regularnych darczyńców wg roku'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

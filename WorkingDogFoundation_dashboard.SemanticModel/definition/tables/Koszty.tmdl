@@ -1,0 +1,54 @@
+table Koszty
+	lineageTag: def69610-2388-4c63-aedd-e890701eb1db
+
+	column 'Kategoria główna'
+		dataType: string
+		lineageTag: d6cd2a7c-bf23-4ca7-b245-2376862787cd
+		summarizeBy: none
+		sourceColumn: Kategoria główna
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rok
+		dataType: int64
+		formatString: 0
+		lineageTag: 90513c4f-d6f1-4fbc-a625-726770908bdc
+		summarizeBy: none
+		sourceColumn: Rok
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kwota
+		dataType: double
+		lineageTag: 0a385785-ee6d-4e03-9f70-7ba10ae01134
+		summarizeBy: sum
+		sourceColumn: Kwota
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Typ
+		dataType: string
+		lineageTag: 2cf5f340-73ed-4c06-973b-d262b908e6c4
+		summarizeBy: none
+		sourceColumn: Typ
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Koszty = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-dane_finansowe.xlsx"), null, true),
+				    Koszty_Sheet = Source{[Item="Koszty",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(Koszty_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Kategoria główna", type text}, {"Rok", Int64.Type}, {"Kwota", type number}}),
+				    #"Added Custom" = Table.AddColumn(#"Changed Type", "Typ", each "Koszty")
+				in
+				    #"Added Custom"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

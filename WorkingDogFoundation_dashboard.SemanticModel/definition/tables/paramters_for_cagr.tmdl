@@ -1,0 +1,71 @@
+table paramters_for_cagr
+	lineageTag: adb7265c-02ba-460c-9ea9-e40a169ee49b
+
+	measure CAGR =
+			
+			VAR MinYear =
+			    CALCULATE(MIN('paramters_for_cagr'[Rok]), ALLSELECTED('paramters_for_cagr'))
+			VAR MaxYear =
+			    CALCULATE(MAX('paramters_for_cagr'[Rok]), ALLSELECTED('paramters_for_cagr'))
+			VAR BeginningValue =
+			    CALCULATE(SUM('paramters_for_cagr'[Value]), 'paramters_for_cagr'[Rok] = MinYear)
+			VAR EndingValue =
+			    CALCULATE(SUM('paramters_for_cagr'[Value]), 'paramters_for_cagr'[Rok] = MaxYear)
+			VAR Years = MaxYear - MinYear
+			RETURN
+			IF(
+			    BeginningValue > 0 && Years > 0,
+			    ((EndingValue / BeginningValue) ^ (1 / Years) - 1)
+			)
+		formatString: 0.00
+		lineageTag: 40af4a19-8a6d-4058-a3c1-2e4ce591b7b8
+
+		changedProperty = IsHidden
+
+	column Rok
+		dataType: int64
+		formatString: 0
+		lineageTag: 3dd2b306-13aa-4964-8e1f-b821ba108e83
+		summarizeBy: none
+		sourceColumn: Rok
+
+		annotation SummarizationSetBy = Automatic
+
+	column Attribute
+		dataType: string
+		lineageTag: ae9c94db-a75c-444e-9dce-da3a629d81ad
+		summarizeBy: none
+		sourceColumn: Attribute
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: double
+		lineageTag: b6f88b5c-506a-4f94-a57f-87d302d81d1c
+		summarizeBy: sum
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition paramters_for_cagr = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-dane_2023-2025.xlsx"), null, true),
+				    #"working_dogs_foundation-dane_20_Sheet" = Source{[Item="working_dogs_foundation-dane_20",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"working_dogs_foundation-dane_20_Sheet", [PromoteAllScalars=true]),
+				    #"Added Custom" = Table.AddColumn(#"Promoted Headers", "Liczba lokalizacji w której trenerzy", each List.Count(Text.Split([#"Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)"], ","))),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Added Custom",{{"Rok", type any}, {"Liczba zgłoszeń do projektu #Adopsiaki", Int64.Type}, {"Rodziny objęte wsparciem w projekcie #Adopsiaki", Int64.Type}, {"Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)", type text}, {"Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych", Int64.Type}, {"Liczba placówek objętych warsztatami", Int64.Type}, {"Lokalizacje placówek, w których odbyły się warsztaty", type text}, {"Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company", Int64.Type}, {"Lokalizacje warsztatów/eventów dla firm", type text}, {"Liczba wolontariuszy w Fundacji (stan na koniec roku)", Int64.Type}, {"Obserwujący LinkedIn (stan na koniec roku)", Int64.Type}, {"Obserwujący Facebook (stan na koniec roku)", Int64.Type}, {"Obserwujący Instagram (stan na koniec roku)", Int64.Type}, {"Liczba regularnych darczyńców (stan na koniec roku)", Int64.Type}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Changed Type", each ([Rok] <> "do 02.2026 włącznie")),
+				    #"Removed Columns" = Table.RemoveColumns(#"Filtered Rows",{"Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)", "Lokalizacje placówek, w których odbyły się warsztaty", "Lokalizacje warsztatów/eventów dla firm"}),
+				    #"Unpivoted Columns" = Table.UnpivotOtherColumns(#"Removed Columns", {"Rok"}, "Attribute", "Value"),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Unpivoted Columns",{{"Value", type number}, {"Rok", Int64.Type}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

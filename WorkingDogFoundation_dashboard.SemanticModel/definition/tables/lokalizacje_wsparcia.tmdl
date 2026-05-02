@@ -1,0 +1,62 @@
+table lokalizacje_wsparcia
+	lineageTag: 35409410-8758-4632-ae33-73fb0aacddc3
+
+	column Rok
+		dataType: int64
+		formatString: 0
+		lineageTag: f54bae43-756a-401e-b86b-3b901ee2b9c2
+		summarizeBy: none
+		sourceColumn: Rok
+
+		annotation SummarizationSetBy = Automatic
+
+	column Value
+		dataType: string
+		lineageTag: 35723185-85e0-40e1-864a-65aabdebbbdc
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = Automatic
+
+	column Attribute
+		dataType: string
+		lineageTag: 62c33134-f59f-4cd1-b057-f206bf2e50a6
+		summarizeBy: none
+		sourceColumn: Attribute
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kategoria
+		dataType: string
+		lineageTag: 0024221e-61f1-4391-9205-4df1cfb0953e
+		summarizeBy: none
+		sourceColumn: Kategoria
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lokalizacje_wsparcia = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-dane_2023-2025.xlsx"), null, true),
+				    #"working_dogs_foundation-dane_20_Sheet" = Source{[Item="working_dogs_foundation-dane_20",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(#"working_dogs_foundation-dane_20_Sheet", [PromoteAllScalars=true]),
+				    #"Filtered Rows" = Table.SelectRows(#"Promoted Headers", each ([Rok] <> "do 02.2026 włącznie")),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows",{{"Rok", type any}, {"Liczba zgłoszeń do projektu #Adopsiaki", Int64.Type}, {"Rodziny objęte wsparciem w projekcie #Adopsiaki", Int64.Type}, {"Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)", type text}, {"Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych", Int64.Type}, {"Liczba placówek objętych warsztatami", Int64.Type}, {"Lokalizacje placówek, w których odbyły się warsztaty", type text}, {"Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company", Int64.Type}, {"Lokalizacje warsztatów/eventów dla firm", type text}, {"Liczba wolontariuszy w Fundacji (stan na koniec roku)", Int64.Type}, {"Obserwujący LinkedIn (stan na koniec roku)", Int64.Type}, {"Obserwujący Facebook (stan na koniec roku)", Int64.Type}, {"Obserwujący Instagram (stan na koniec roku)", Int64.Type}, {"Liczba regularnych darczyńców (stan na koniec roku)", Int64.Type}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Liczba zgłoszeń do projektu #Adopsiaki", "Rodziny objęte wsparciem w projekcie #Adopsiaki", "Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych", "Liczba placówek objętych warsztatami", "Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company", "Liczba wolontariuszy w Fundacji (stan na koniec roku)", "Obserwujący LinkedIn (stan na koniec roku)", "Obserwujący Facebook (stan na koniec roku)", "Obserwujący Instagram (stan na koniec roku)", "Liczba regularnych darczyńców (stan na koniec roku)"}),
+				    #"Unpivoted Columns" = Table.UnpivotOtherColumns(#"Removed Columns", {"Rok"}, "Attribute", "Value"),
+				    #"Split Column by Delimiter" = Table.SplitColumn(#"Unpivoted Columns", "Value", Splitter.SplitTextByDelimiter(",", QuoteStyle.Csv), {"Value.1", "Value.2", "Value.3", "Value.4", "Value.5", "Value.6", "Value.7", "Value.8", "Value.9", "Value.10", "Value.11", "Value.12", "Value.13"}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Split Column by Delimiter",{{"Value.1", type text}, {"Value.2", type text}, {"Value.3", type text}, {"Value.4", type text}, {"Value.5", type text}, {"Value.6", type text}, {"Value.7", type text}, {"Value.8", type text}, {"Value.9", type text}, {"Value.10", type text}, {"Value.11", type text}, {"Value.12", type text}, {"Value.13", type text}}),
+				    #"Unpivoted Columns1" = Table.UnpivotOtherColumns(#"Changed Type1", {"Rok", "Attribute"}, "Attribute.1", "Value"),
+				    #"Removed Columns1" = Table.RemoveColumns(#"Unpivoted Columns1",{"Attribute.1"}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Removed Columns1",{{"Rok", Int64.Type}}),
+				    #"Merged Queries" = Table.NestedJoin(#"Changed Type2", {"Attribute"}, Nazwa_slicer, {"Nazwa oryginalna"}, "Nazwa_slicer", JoinKind.LeftOuter),
+				    #"Expanded Nazwa_slicer" = Table.ExpandTableColumn(#"Merged Queries", "Nazwa_slicer", {"Nazwa slicer"}, {"Nazwa_slicer.Nazwa slicer"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Expanded Nazwa_slicer",{{"Nazwa_slicer.Nazwa slicer", "Kategoria"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

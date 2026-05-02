@@ -1,0 +1,80 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "03b1adac30b66396c71e",
+  "position": {
+    "x": 886.20208288337642,
+    "y": 0,
+    "z": 17000,
+    "height": 52.52279635258359,
+    "width": 351.12462006079028,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Źródło danych: ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#a9a9a9"
+                    }
+                  },
+                  {
+                    "value": "BI_NGO GitHub ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "10pt",
+                      "color": "#a9a9a9"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Last refreshed at ",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#a9a9a9"
+                    }
+                  },
+                  {
+                    "value": "19.04.2026 CET",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "10pt",
+                      "color": "#a9a9a9"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "81fe5f079155830cbce7"
+}

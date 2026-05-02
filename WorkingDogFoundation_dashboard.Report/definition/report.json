@@ -1,0 +1,90 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.2.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU02",
+      "reportVersionAtImport": {
+        "visual": "2.6.0",
+        "report": "3.1.0",
+        "page": "2.3.0"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Working_dog_foundation_colors8503884479573978.json",
+      "reportVersionAtImport": {
+        "visual": "2.7.0",
+        "report": "3.2.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU02",
+          "path": "BaseThemes/CY26SU02.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "2023_Facebook_icon.svg26583147120959105.png",
+          "path": "2023_Facebook_icon.svg26583147120959105.png",
+          "type": "Image"
+        },
+        {
+          "name": "Instagram_logo_202218894687082549766.svg",
+          "path": "Instagram_logo_202218894687082549766.svg",
+          "type": "Image"
+        },
+        {
+          "name": "LinkedIn_Logo_2013.svg_-_Copy584409304982725.png",
+          "path": "LinkedIn_Logo_2013.svg_-_Copy584409304982725.png",
+          "type": "Image"
+        },
+        {
+          "name": "WDF_Logo_Dark_Red_Filled_Dog9310625424039976.png",
+          "path": "WDF_Logo_Dark_Red_Filled_Dog9310625424039976.png",
+          "type": "Image"
+        },
+        {
+          "name": "Working_dog_foundation_colors8503884479573978.json",
+          "path": "Working_dog_foundation_colors8503884479573978.json",
+          "type": "CustomTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

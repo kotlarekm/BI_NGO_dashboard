@@ -1,0 +1,19 @@
+{
+    "name": "Working dog foundation colors",
+    "dataColors": [
+        "#092E5A",
+        "#517494",
+        "#829CB3",
+        "#AABECE",
+        "#92DFF9",
+        "#0FA589",
+        "#ED4C3F",
+        "#CDDBE5",
+        "#FFC4C4",
+        "#000000",
+        "#FFFFFF"
+    ],
+    "background": "#FFFFFF",
+    "foreground": "#000000",
+    "tableAccent": "#CDDBE5"
+}

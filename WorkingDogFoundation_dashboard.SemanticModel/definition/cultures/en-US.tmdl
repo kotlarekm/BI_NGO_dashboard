@@ -1,0 +1,4021 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "working_dogs_foundation_dane_20": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "working dogs foundation dane 20": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "working dog foundation dane 20": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "working_dogs_foundation-dane_20": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dane 20": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "foundation dane 20": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dogs foundation dane 20": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dog foundation dane 20": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.liczba_zgłoszeń_do_projektu_adopsiaki": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Liczba zgłoszeń do projektu #Adopsiaki"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "liczba zgłoszeń do projektu #adopsiaki": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.rodziny_objęte_wsparciem_w_projekcie_adopsiaki": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Rodziny objęte wsparciem w projekcie #Adopsiaki"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rodziny objęte wsparciem w projekcie #adopsiaki": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.lokalizacje_w_których_trenerzy_udzielali_wsparcia_w_projekcie_adopsiaki_kumulatywnie_od_początku_działania_fundacji": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Lokalizacje, w których trenerzy udzielali wsparcia w projekcie #Adopsiaki (kumulatywnie od początku działania Fundacji)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lokalizacje, w których trenerzy udzielali wsparcia w projekcie #adopsiaki (kumulatywnie od początku działania fundacji)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "lokalizacje, w których trenerzy udzielali wsparcia w projekcie #adopsiaki": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.liczba_dzieci_w_szkołach_i_przedszkolach_które_wzięły_udział_w_warsztatach_edukacyjnych": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "liczba dzieci w szkołach i przedszkolach, które wzięły udział w warsztatach edukacyjnych": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.liczba_placówek_objętych_warsztatami": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Liczba placówek objętych warsztatami"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "liczba placówek objętych warsztatami": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.lokalizacje_placówek_w_których_odbyły_się_warsztaty": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Lokalizacje placówek, w których odbyły się warsztaty"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lokalizacje placówek, w których odbyły się warsztaty": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.liczba_firm_w_których_odbyły_się_warsztaty_webinary_dog_friendly_company": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Liczba firm, w których odbyły się warsztaty/webinary Dog Friendly Company"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "liczba firm, w których odbyły się warsztaty/webinary dog friendly company": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "liczba firm, w których odbyły się warsztaty": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "liczba firm , w których odbyły się warsztaty webinary dog friendly company": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "webinary dog friendly company": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "webinary dog friendly co": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "webinary dog friendly corp": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "webinary dog friendly corporation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "webinary dog friendly corps": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "webinary dog friendly employer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "webinary dog friendly enterprise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        },
+			        {
+			          "webinary dog friendly business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "webinary dog friendly group": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "webinary dog friendly conglomerate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "webinary dog friendly co inc": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.636
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.lokalizacje_warsztatów_eventów_dla_firm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Lokalizacje warsztatów/eventów dla firm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lokalizacje warsztatów/eventów dla firm": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "lokalizacje warsztatów": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "lokalizacje warsztatów eventów dla firm": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "eventów dla firm": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.liczba_wolontariuszy_w_fundacji_stan_na_koniec_roku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Liczba wolontariuszy w Fundacji (stan na koniec roku)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "liczba wolontariuszy w fundacji (stan na koniec roku)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "liczba wolontariuszy w fundacji": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.obserwujący_LinkedIn_stan_na_koniec_roku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Obserwujący LinkedIn (stan na koniec roku)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "obserwujący LinkedIn (stan na koniec roku)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "obserwujący LinkedIn": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.obserwujący_facebook_stan_na_koniec_roku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Obserwujący Facebook (stan na koniec roku)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "obserwujący facebook (stan na koniec roku)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "obserwujący facebook": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.obserwuj261cy_instagram_stan_na_koniec_roku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Obserwuj&#261;cy Instagram (stan na koniec roku)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "obserwuj&#261;cy instagram (stan na koniec roku)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "obserwuj&#261;cy instagram": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.liczba_regularnych_darczyńców_stan_na_koniec_roku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Liczba regularnych darczyńców (stan na koniec roku)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "liczba regularnych darczyńców (stan na koniec roku)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "liczba regularnych darczyńców": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.miejsca_objęte_warsztatami": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "Miejsca objęte warsztatami"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "miejsca objęte warsztatami": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20.CAGR_dzieci": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_20",
+			          "ConceptualProperty": "CAGR_Dzieci"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CAGR dzieci": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CAGR_Dzieci": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dane finansowe": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.kategoria_główna": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "Kategoria główna"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "kategoria główna": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.kategoria_szczegółowa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "Kategoria szczegółowa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kategoria szczegółowa": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "Rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.kwota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "Kwota"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kwota": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.typ": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "Typ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "typ": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.Nazwa_slicer_nazwa_slicer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "Nazwa_slicer.Nazwa slicer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Nazwa_slicer.nazwa slicer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Kategoria główna": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.CAGR_money": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "CAGR_money"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CAGR money": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CAGR_money": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "money": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "cagr currency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "cagr coinage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "cagr dosh": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "cagr dough": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "currency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "coinage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dosh": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dough": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "cagr cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "cagr change": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.yo_Y_money": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "YoY_Money"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "yo Y money": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "YoY_Money": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "yo y currency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "yo y coinage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "yo y dosh": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "yo y dough": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "yo y cash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "yo y change": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "yo y ready": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "yo y bread": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "yo y wealth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "yo y income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        }
+			      ]
+			    },
+			    "dane_finansowe.max_year_income": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dane finansowe",
+			          "ConceptualProperty": "MaxYearIncome"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "max year income": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "MaxYearIncome": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "income": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "year income": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "max yr income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "yr income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "maximum year income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "max year revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "max year salary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "year revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "year salary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "max year pay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "salary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "darczyńcy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Darczyńcy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "darczyńcy": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "darczyńcy.id_darczyncy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Darczyńcy",
+			          "ConceptualProperty": "id_darczyncy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id darczyncy": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_darczyncy": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification darczyncy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity darczyncy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier darczyncy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential darczyncy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "darczyńcy.wysokosc_wplaty": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Darczyńcy",
+			          "ConceptualProperty": "wysokosc_wplaty"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wysokosc wplaty": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "wysokosc_wplaty": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "darczyńcy.sposob_platnosci": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Darczyńcy",
+			          "ConceptualProperty": "sposob_platnosci"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sposob platnosci": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sposob_platnosci": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "koszty": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Koszty"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "koszty": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "koszty.kategoria_główna": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Koszty",
+			          "ConceptualProperty": "Kategoria główna"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kategoria główna": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "koszty.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Koszty",
+			          "ConceptualProperty": "Rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "koszty.kwota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Koszty",
+			          "ConceptualProperty": "Kwota"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kwota": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "koszty.typ": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Koszty",
+			          "ConceptualProperty": "Typ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "typ": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "lokalizacje_wsparcia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lokalizacje wsparcia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "lokalizacje_wsparcia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "lokalizacje_wsparcia",
+			          "ConceptualProperty": "Rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia.value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "lokalizacje_wsparcia",
+			          "ConceptualProperty": "Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "significance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "usefulness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia.attribute": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "lokalizacje_wsparcia",
+			          "ConceptualProperty": "Attribute"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "attribute": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "trait": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aspect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "characteristic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "feature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "power": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia.kategoria": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "lokalizacje_wsparcia",
+			          "ConceptualProperty": "Kategoria"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "kategoria": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paramters_for_cagr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "paramter for cagr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "paramters_for_cagr": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paramters_for_cagr",
+			          "ConceptualProperty": "Rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr.attribute": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paramters_for_cagr",
+			          "ConceptualProperty": "Attribute"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "attribute": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "trait": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aspect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "characteristic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "feature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "power": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr.value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paramters_for_cagr",
+			          "ConceptualProperty": "Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "significance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "usefulness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr.cagr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paramters_for_cagr",
+			          "ConceptualProperty": "CAGR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cagr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "nazwa_slicer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Nazwa_slicer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nazwa slicer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nazwa_slicer": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "nazwa_slicer.nazwa_oryginalna": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Nazwa_slicer",
+			          "ConceptualProperty": "Nazwa oryginalna"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nazwa oryginalna": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "nazwa_slicer.nazwa_slicer": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Nazwa_slicer",
+			          "ConceptualProperty": "Nazwa slicer"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nazwa slicer": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nazwa slicer name": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "working_dogs_foundation_dane_2026": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "working dogs foundation dane 2026": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "working dog foundation dane 2026": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "working_dogs_foundation-dane_2026": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dane 2026": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "foundation dane 2026": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dogs foundation dane 2026": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dog foundation dane 2026": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026.rok_input": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026",
+			          "ConceptualProperty": "Rok_input"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok input": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Rok_input": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "rok contribution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok effort": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok participation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok involvement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok idea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok feedback": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok response": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rok say": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026.attribute": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026",
+			          "ConceptualProperty": "Attribute"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "attribute": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "trait": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "aspect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "characteristic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "feature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "point": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "power": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026.value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026",
+			          "ConceptualProperty": "Value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "value": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "worth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "rate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "importance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "significance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "usefulness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "consequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026.ekstrapolowana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026",
+			          "ConceptualProperty": "Ekstrapolowana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ekstrapolowana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026.rok": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026",
+			          "ConceptualProperty": "Rok"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rok": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026.yo_Y_2026": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "working_dogs_foundation-dane_2026",
+			          "ConceptualProperty": "YoY_2026"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "yo Y 2026": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "YoY_2026": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "nazwa_slicer_is_named_nazwa_slicer": {
+			      "Binding": {
+			        "ConceptualEntity": "Nazwa_slicer"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "nazwa_slicer": {
+			          "Target": {
+			            "Entity": "nazwa_slicer"
+			          }
+			        },
+			        "nazwa_slicer.nazwa_slicer": {
+			          "Target": {
+			            "Entity": "nazwa_slicer.nazwa_slicer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "nazwa_slicer"
+			            },
+			            "Name": {
+			              "Role": "nazwa_slicer.nazwa_slicer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nazwa_slicers_are_names_IDs_of_nazwa_slicers"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "nazwa_slicer"
+			            },
+			            "Object": {
+			              "Role": "nazwa_slicer.nazwa_slicer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nazwa_slicers_have_nazwa_slicers"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_rok": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.rok": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.rok"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_roks"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_liczba_zgłoszeń_do_projektu_adopsiaki": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.liczba_zgłoszeń_do_projektu_adopsiaki": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.liczba_zgłoszeń_do_projektu_adopsiaki"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.liczba_zgłoszeń_do_projektu_adopsiaki"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_liczba_zgłoszeń_do_projektu_adopsiakis"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_rodziny_objęte_wsparciem_w_projekcie_adopsiaki": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.rodziny_objęte_wsparciem_w_projekcie_adopsiaki": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.rodziny_objęte_wsparciem_w_projekcie_adopsiaki"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.rodziny_objęte_wsparciem_w_projekcie_adopsiaki"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_rodziny_objęte_wsparciem_w_projekcie_adopsiakis"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_lokalizacje_w_których_trenerzy_udzielali_wsparcia_w_projekcie_adopsiaki_kumulatywnie_od_początku_działania_fundacji": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.lokalizacje_w_których_trenerzy_udzielali_wsparcia_w_projekcie_adopsiaki_kumulatywnie_od_początku_działania_fundacji": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.lokalizacje_w_których_trenerzy_udzielali_wsparcia_w_projekcie_adopsiaki_kumulatywnie_od_początku_działania_fundacji"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.lokalizacje_w_których_trenerzy_udzielali_wsparcia_w_projekcie_adopsiaki_kumulatywnie_od_początku_działania_fundacji"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_lokalizacje_w_których_trenerzy_udzielali_wsparcia_w_projekcie_adopsiaki_kumulatywnie_od_początku_działania_fundacji"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_liczba_dzieci_w_szkołach_i_przedszkolach_które_wzięły_udział_w_warsztatach_edukacyjnych": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.liczba_dzieci_w_szkołach_i_przedszkolach_które_wzięły_udział_w_warsztatach_edukacyjnych": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.liczba_dzieci_w_szkołach_i_przedszkolach_które_wzięły_udział_w_warsztatach_edukacyjnych"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.liczba_dzieci_w_szkołach_i_przedszkolach_które_wzięły_udział_w_warsztatach_edukacyjnych"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_liczba_dzieci_w_szkołach_i_przedszkolach_które_wzięły_udział_w_warsztatach_edukacyjnyches"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_liczba_placówek_objętych_warsztatami": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.liczba_placówek_objętych_warsztatami": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.liczba_placówek_objętych_warsztatami"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.liczba_placówek_objętych_warsztatami"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_liczba_placówek_objętych_warsztatamis"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_lokalizacje_placówek_w_których_odbyły_się_warsztaty": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.lokalizacje_placówek_w_których_odbyły_się_warsztaty": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.lokalizacje_placówek_w_których_odbyły_się_warsztaty"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.lokalizacje_placówek_w_których_odbyły_się_warsztaty"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_lokalizacje_placówek_w_których_odbyły_się_warsztaties"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_liczba_firm_w_których_odbyły_się_warsztaty_webinary_dog_friendly_company": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.liczba_firm_w_których_odbyły_się_warsztaty_webinary_dog_friendly_company": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.liczba_firm_w_których_odbyły_się_warsztaty_webinary_dog_friendly_company"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.liczba_firm_w_których_odbyły_się_warsztaty_webinary_dog_friendly_company"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_liczba_firm_w_których_odbyły_się_warsztaty_webinary_dog_friendly_companies"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_lokalizacje_warsztatów_eventów_dla_firm": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.lokalizacje_warsztatów_eventów_dla_firm": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.lokalizacje_warsztatów_eventów_dla_firm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.lokalizacje_warsztatów_eventów_dla_firm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_lokalizacje_warsztatów_eventów_dla_firms"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_liczba_wolontariuszy_w_fundacji_stan_na_koniec_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.liczba_wolontariuszy_w_fundacji_stan_na_koniec_roku": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.liczba_wolontariuszy_w_fundacji_stan_na_koniec_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.liczba_wolontariuszy_w_fundacji_stan_na_koniec_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_liczba_wolontariuszy_w_fundacji_stan_na_koniec_roku"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_obserwujący_LinkedIn_stan_na_koniec_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.obserwujący_LinkedIn_stan_na_koniec_roku": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.obserwujący_LinkedIn_stan_na_koniec_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.obserwujący_LinkedIn_stan_na_koniec_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_obserwujący_LinkedIn_stan_na_koniec_roku"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_obserwujący_facebook_stan_na_koniec_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.obserwujący_facebook_stan_na_koniec_roku": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.obserwujący_facebook_stan_na_koniec_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.obserwujący_facebook_stan_na_koniec_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_obserwujący_facebook_stan_na_koniec_roku"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_obserwuj261cy_instagram_stan_na_koniec_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.obserwuj261cy_instagram_stan_na_koniec_roku": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.obserwuj261cy_instagram_stan_na_koniec_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.obserwuj261cy_instagram_stan_na_koniec_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_obserwuj261cy_instagram_stan_na_koniec_roku"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_liczba_regularnych_darczyńców_stan_na_koniec_roku": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.liczba_regularnych_darczyńców_stan_na_koniec_roku": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.liczba_regularnych_darczyńców_stan_na_koniec_roku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.liczba_regularnych_darczyńców_stan_na_koniec_roku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_liczba_regularnych_darczyńców_stan_na_koniec_roku"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_miejsca_objęte_warsztatami": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.miejsca_objęte_warsztatami": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.miejsca_objęte_warsztatami"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.miejsca_objęte_warsztatami"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_miejsca_objęte_warsztatamis"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_CAGR_dzieci": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20.CAGR_dzieci": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20.CAGR_dzieci"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20.CAGR_dzieci"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_CAGR_dzieci"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_kategoria_szczegółowa": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.kategoria_szczegółowa": {
+			          "Target": {
+			            "Entity": "dane_finansowe.kategoria_szczegółowa"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.kategoria_szczegółowa"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_kategoria_szczegółowas"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_kwota": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.kwota": {
+			          "Target": {
+			            "Entity": "dane_finansowe.kwota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.kwota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_kwotas"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_typ": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.typ": {
+			          "Target": {
+			            "Entity": "dane_finansowe.typ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.typ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_typs"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_Nazwa_slicer_nazwa_slicer": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.Nazwa_slicer_nazwa_slicer": {
+			          "Target": {
+			            "Entity": "dane_finansowe.Nazwa_slicer_nazwa_slicer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.Nazwa_slicer_nazwa_slicer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_Nazwa_slicer_nazwa_slicers"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_CAGR_money": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.CAGR_money": {
+			          "Target": {
+			            "Entity": "dane_finansowe.CAGR_money"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.CAGR_money"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_CAGR_money"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_yo_Y_money": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.yo_Y_money": {
+			          "Target": {
+			            "Entity": "dane_finansowe.yo_Y_money"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.yo_Y_money"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_yo_Y_money"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_max_year_income": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "dane_finansowe.max_year_income": {
+			          "Target": {
+			            "Entity": "dane_finansowe.max_year_income"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe.max_year_income"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_max_year_income"
+			        }
+			      ]
+			    },
+			    "darczyńcy_has_id_darczyncy": {
+			      "Binding": {
+			        "ConceptualEntity": "Darczyńcy"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "darczyńcy": {
+			          "Target": {
+			            "Entity": "darczyńcy"
+			          }
+			        },
+			        "darczyńcy.id_darczyncy": {
+			          "Target": {
+			            "Entity": "darczyńcy.id_darczyncy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "darczyńcy"
+			            },
+			            "Object": {
+			              "Role": "darczyńcy.id_darczyncy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "darczyńcies_have_id_darczyncies"
+			        }
+			      ]
+			    },
+			    "darczyńcy_has_wysokosc_wplaty": {
+			      "Binding": {
+			        "ConceptualEntity": "Darczyńcy"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "darczyńcy": {
+			          "Target": {
+			            "Entity": "darczyńcy"
+			          }
+			        },
+			        "darczyńcy.wysokosc_wplaty": {
+			          "Target": {
+			            "Entity": "darczyńcy.wysokosc_wplaty"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "darczyńcy"
+			            },
+			            "Object": {
+			              "Role": "darczyńcy.wysokosc_wplaty"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "darczyńcies_have_wysokosc_wplaties"
+			        }
+			      ]
+			    },
+			    "darczyńcy_has_sposob_platnosci": {
+			      "Binding": {
+			        "ConceptualEntity": "Darczyńcy"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "darczyńcy": {
+			          "Target": {
+			            "Entity": "darczyńcy"
+			          }
+			        },
+			        "darczyńcy.sposob_platnosci": {
+			          "Target": {
+			            "Entity": "darczyńcy.sposob_platnosci"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "darczyńcy"
+			            },
+			            "Object": {
+			              "Role": "darczyńcy.sposob_platnosci"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "darczyńcies_have_sposob_platnoscis"
+			        }
+			      ]
+			    },
+			    "koszty_has_kategoria_główna": {
+			      "Binding": {
+			        "ConceptualEntity": "Koszty"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "koszty": {
+			          "Target": {
+			            "Entity": "koszty"
+			          }
+			        },
+			        "koszty.kategoria_główna": {
+			          "Target": {
+			            "Entity": "koszty.kategoria_główna"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "koszty"
+			            },
+			            "Object": {
+			              "Role": "koszty.kategoria_główna"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "koszties_have_kategoria_głównas"
+			        }
+			      ]
+			    },
+			    "koszty_has_rok": {
+			      "Binding": {
+			        "ConceptualEntity": "Koszty"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "koszty": {
+			          "Target": {
+			            "Entity": "koszty"
+			          }
+			        },
+			        "koszty.rok": {
+			          "Target": {
+			            "Entity": "koszty.rok"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "koszty"
+			            },
+			            "Object": {
+			              "Role": "koszty.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "koszties_have_roks"
+			        }
+			      ]
+			    },
+			    "koszty_has_kwota": {
+			      "Binding": {
+			        "ConceptualEntity": "Koszty"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "koszty": {
+			          "Target": {
+			            "Entity": "koszty"
+			          }
+			        },
+			        "koszty.kwota": {
+			          "Target": {
+			            "Entity": "koszty.kwota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "koszty"
+			            },
+			            "Object": {
+			              "Role": "koszty.kwota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "koszties_have_kwotas"
+			        }
+			      ]
+			    },
+			    "koszty_has_typ": {
+			      "Binding": {
+			        "ConceptualEntity": "Koszty"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "koszty": {
+			          "Target": {
+			            "Entity": "koszty"
+			          }
+			        },
+			        "koszty.typ": {
+			          "Target": {
+			            "Entity": "koszty.typ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "koszty"
+			            },
+			            "Object": {
+			              "Role": "koszty.typ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "koszties_have_typs"
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia_has_value": {
+			      "Binding": {
+			        "ConceptualEntity": "lokalizacje_wsparcia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lokalizacje_wsparcia": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia"
+			          }
+			        },
+			        "lokalizacje_wsparcia.value": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia.value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lokalizacje_wsparcia"
+			            },
+			            "Object": {
+			              "Role": "lokalizacje_wsparcia.value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lokalizacje_wsparcias_have_values"
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia_has_attribute": {
+			      "Binding": {
+			        "ConceptualEntity": "lokalizacje_wsparcia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lokalizacje_wsparcia": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia"
+			          }
+			        },
+			        "lokalizacje_wsparcia.attribute": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia.attribute"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lokalizacje_wsparcia"
+			            },
+			            "Object": {
+			              "Role": "lokalizacje_wsparcia.attribute"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lokalizacje_wsparcias_have_attributes"
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia_has_kategoria": {
+			      "Binding": {
+			        "ConceptualEntity": "lokalizacje_wsparcia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lokalizacje_wsparcia": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia"
+			          }
+			        },
+			        "lokalizacje_wsparcia.kategoria": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia.kategoria"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lokalizacje_wsparcia"
+			            },
+			            "Object": {
+			              "Role": "lokalizacje_wsparcia.kategoria"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lokalizacje_wsparcias_have_kategorias"
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr_has_attribute": {
+			      "Binding": {
+			        "ConceptualEntity": "paramters_for_cagr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "paramter_for_cagr": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr"
+			          }
+			        },
+			        "paramter_for_cagr.attribute": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr.attribute"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "paramter_for_cagr"
+			            },
+			            "Object": {
+			              "Role": "paramter_for_cagr.attribute"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "paramter_for_cagr_have_attributes"
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr_has_value": {
+			      "Binding": {
+			        "ConceptualEntity": "paramters_for_cagr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "paramter_for_cagr": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr"
+			          }
+			        },
+			        "paramter_for_cagr.value": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr.value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "paramter_for_cagr"
+			            },
+			            "Object": {
+			              "Role": "paramter_for_cagr.value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "paramter_for_cagr_have_values"
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr_has_cagr": {
+			      "Binding": {
+			        "ConceptualEntity": "paramters_for_cagr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "paramter_for_cagr": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr"
+			          }
+			        },
+			        "paramter_for_cagr.cagr": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr.cagr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "paramter_for_cagr"
+			            },
+			            "Object": {
+			              "Role": "paramter_for_cagr.cagr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "paramter_for_cagr_have_cagr"
+			        }
+			      ]
+			    },
+			    "nazwa_slicer_has_nazwa_oryginalna": {
+			      "Binding": {
+			        "ConceptualEntity": "Nazwa_slicer"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "nazwa_slicer": {
+			          "Target": {
+			            "Entity": "nazwa_slicer"
+			          }
+			        },
+			        "nazwa_slicer.nazwa_oryginalna": {
+			          "Target": {
+			            "Entity": "nazwa_slicer.nazwa_oryginalna"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "nazwa_slicer"
+			            },
+			            "Object": {
+			              "Role": "nazwa_slicer.nazwa_oryginalna"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nazwa_slicers_have_nazwa_oryginalnas"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026_has_rok_input": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026"
+			          }
+			        },
+			        "working_dogs_foundation_dane_2026.rok_input": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026.rok_input"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_2026"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_2026.rok_input"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_2026_have_rok_inputs"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026_has_attribute": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026"
+			          }
+			        },
+			        "working_dogs_foundation_dane_2026.attribute": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026.attribute"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_2026"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_2026.attribute"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_2026_have_attributes"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026_has_value": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026"
+			          }
+			        },
+			        "working_dogs_foundation_dane_2026.value": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026.value"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_2026"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_2026.value"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_2026_have_values"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026_has_ekstrapolowana": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026"
+			          }
+			        },
+			        "working_dogs_foundation_dane_2026.ekstrapolowana": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026.ekstrapolowana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_2026"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_2026.ekstrapolowana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_2026_have_ekstrapolowanas"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026_has_rok": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026"
+			          }
+			        },
+			        "working_dogs_foundation_dane_2026.rok": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026.rok"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_2026"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_2026.rok"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_2026_have_roks"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_2026_has_yo_Y_2026": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_2026"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026"
+			          }
+			        },
+			        "working_dogs_foundation_dane_2026.yo_Y_2026": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_2026.yo_Y_2026"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_2026"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_2026.yo_Y_2026"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_2026_have_yo_Y_2026"
+			        }
+			      ]
+			    },
+			    "working_dogs_foundation_dane_20_has_koszty": {
+			      "Binding": {
+			        "ConceptualEntity": "working_dogs_foundation-dane_20"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        },
+			        "koszty": {
+			          "Target": {
+			            "Entity": "koszty"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "koszty"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_koszties"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_working_dogs_foundation_dane_20": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_working_dogs_foundation_dane_20"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_dane_finansowes"
+			        }
+			      ]
+			    },
+			    "dane_finansowe_has_nazwa_slicer": {
+			      "Binding": {
+			        "ConceptualEntity": "Dane finansowe"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dane_finansowe": {
+			          "Target": {
+			            "Entity": "dane_finansowe"
+			          }
+			        },
+			        "nazwa_slicer": {
+			          "Target": {
+			            "Entity": "nazwa_slicer"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dane_finansowe"
+			            },
+			            "Object": {
+			              "Role": "nazwa_slicer"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dane_finansowes_have_nazwa_slicers"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "nazwa_slicer"
+			            },
+			            "Object": {
+			              "Role": "dane_finansowe"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "nazwa_slicers_have_dane_finansowes"
+			        }
+			      ]
+			    },
+			    "koszty_has_working_dogs_foundation_dane_20": {
+			      "Binding": {
+			        "ConceptualEntity": "Koszty"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "koszty": {
+			          "Target": {
+			            "Entity": "koszty"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "koszty"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "koszties_have_working_dogs_foundation_dane_20"
+			        }
+			      ]
+			    },
+			    "lokalizacje_wsparcia_has_working_dogs_foundation_dane_20": {
+			      "Binding": {
+			        "ConceptualEntity": "lokalizacje_wsparcia"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lokalizacje_wsparcia": {
+			          "Target": {
+			            "Entity": "lokalizacje_wsparcia"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lokalizacje_wsparcia"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lokalizacje_wsparcias_have_working_dogs_foundation_dane_20"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "lokalizacje_wsparcia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_lokalizacje_wsparcias"
+			        }
+			      ]
+			    },
+			    "paramter_for_cagr_has_working_dogs_foundation_dane_20": {
+			      "Binding": {
+			        "ConceptualEntity": "paramters_for_cagr"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "paramter_for_cagr": {
+			          "Target": {
+			            "Entity": "paramter_for_cagr"
+			          }
+			        },
+			        "working_dogs_foundation_dane_20": {
+			          "Target": {
+			            "Entity": "working_dogs_foundation_dane_20"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "paramter_for_cagr"
+			            },
+			            "Object": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "paramter_for_cagr_have_working_dogs_foundation_dane_20"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "working_dogs_foundation_dane_20"
+			            },
+			            "Object": {
+			              "Role": "paramter_for_cagr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "working_dogs_foundation_dane_20_have_paramter_for_cagr"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

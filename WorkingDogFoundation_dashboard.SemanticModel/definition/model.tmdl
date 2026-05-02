@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pl-PL
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["working_dogs_foundation-dane_20","Dane finansowe","Darczyńcy","Koszty","lokalizacje_wsparcia","paramters_for_cagr","Nazwa_slicer","working_dogs_foundation-dane_2026"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table working_dogs_foundation-dane_20
+ref table 'Dane finansowe'
+ref table Darczyńcy
+ref table Koszty
+ref table lokalizacje_wsparcia
+ref table paramters_for_cagr
+ref table Nazwa_slicer
+ref table working_dogs_foundation-dane_2026
+
+ref cultureInfo en-US
+

@@ -1,0 +1,125 @@
+table 'Dane finansowe'
+	lineageTag: 78a9de20-0300-44aa-9d91-90fb021e0aad
+
+	measure CAGR_money =
+			
+			VAR MinYear =
+			    CALCULATE(MIN('Dane finansowe'[Rok]), ALLSELECTED('Dane finansowe'))
+			VAR MaxYear =
+			    CALCULATE(MAX('Dane finansowe'[Rok]), ALLSELECTED('Dane finansowe'))
+			VAR BeginningValue =
+			    CALCULATE(SUM('Dane finansowe'[Kwota]), 'Dane finansowe'[Rok] = MinYear)
+			VAR EndingValue =
+			    CALCULATE(SUM('Dane finansowe'[Kwota]), 'Dane finansowe'[Rok] = MaxYear)
+			VAR Years = MaxYear - MinYear
+			RETURN
+			IF(
+			    BeginningValue > 0 && Years > 0,
+			    ((EndingValue / BeginningValue) ^ (1 / Years) - 1)
+			)
+		lineageTag: ec5fc062-94f3-4ebf-84c6-4e78aced9646
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure YoY_Money =
+			
+			VAR MaxYear =
+			    CALCULATE(MAX('Dane finansowe'[Rok]), ALLSELECTED('Dane finansowe'))
+			VAR PrevYear = MaxYear - 1
+			VAR BeginningValue =
+			    CALCULATE(SUM('Dane finansowe'[Kwota]), 'Dane finansowe'[Rok] = PrevYear)
+			VAR EndingValue =
+			    CALCULATE(SUM('Dane finansowe'[Kwota]), 'Dane finansowe'[Rok] = MaxYear)
+			RETURN
+			IF(
+			    BeginningValue > 0,
+			    (EndingValue / BeginningValue)-1
+			)
+		formatString: 0
+		lineageTag: 734053b5-3348-4877-9686-e269a6895f87
+
+	measure MaxYearIncome =
+			
+			VAR MaxYear =
+			    CALCULATE(MAX('Dane finansowe'[Rok]), ALLSELECTED('Dane finansowe'))
+			RETURN
+			CALCULATE(SUM('Dane finansowe'[Kwota]), 'Dane finansowe'[Rok] = MaxYear)
+		lineageTag: 593b2ddd-90cb-4eb0-837a-40d705adde6f
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Kategoria główna'
+		dataType: string
+		lineageTag: 8ca599db-4a1b-4fa5-a798-265d1a317958
+		summarizeBy: none
+		sourceColumn: Kategoria główna
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Kategoria szczegółowa'
+		dataType: string
+		lineageTag: f791945b-d904-48cd-814c-1cf724e58cc0
+		summarizeBy: none
+		sourceColumn: Kategoria szczegółowa
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rok
+		dataType: int64
+		lineageTag: dff74a7e-2484-4121-8d74-4d30d39c2124
+		summarizeBy: none
+		sourceColumn: Rok
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Kwota
+		dataType: double
+		lineageTag: fab587e8-b76c-4f87-8a2d-e4ba51739123
+		summarizeBy: sum
+		sourceColumn: Kwota
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Typ
+		dataType: string
+		lineageTag: 692bd2aa-72f3-4444-869e-16255e44458e
+		summarizeBy: none
+		sourceColumn: Typ
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nazwa_slicer.Nazwa slicer'
+		dataType: string
+		lineageTag: 8bcc44f0-6973-4fec-b8be-8b73e3749e39
+		summarizeBy: none
+		sourceColumn: Nazwa_slicer.Nazwa slicer
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Dane finansowe' = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Work\Tools\BI_NGO\dane\dzialalnosc_fundacji\working_dogs_foundation-dane_finansowe.xlsx"), null, true),
+				    Arkusz1_Sheet = Source{[Item="Arkusz1",Kind="Sheet"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Arkusz1_Sheet,{{"Column1", type text}, {"Column2", type text}, {"Column3", type number}, {"Column4", type number}, {"Column5", type number}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"Kategoria główna", type text}, {"Kategoria szczegółowa", type text}, {"2023", type number}, {"2024", type number}, {"2025", type number}}),
+				    #"Unpivoted Columns" = Table.UnpivotOtherColumns(#"Changed Type1", {"Kategoria główna", "Kategoria szczegółowa"}, "Attribute", "Value"),
+				    #"Renamed Columns" = Table.RenameColumns(#"Unpivoted Columns",{{"Attribute", "Rok"}, {"Value", "Kwota"}}),
+				    #"Added Custom" = Table.AddColumn(#"Renamed Columns", "Typ", each "Przychody"),
+				    #"Appended Query" = Table.Combine({#"Added Custom", Koszty}),
+				    #"Merged Queries" = Table.NestedJoin(#"Appended Query", {"Kategoria główna"}, Nazwa_slicer, {"Nazwa oryginalna"}, "Nazwa_slicer", JoinKind.LeftOuter),
+				    #"Expanded Nazwa_slicer" = Table.ExpandTableColumn(#"Merged Queries", "Nazwa_slicer", {"Nazwa slicer"}, {"Nazwa_slicer.Nazwa slicer"}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Expanded Nazwa_slicer",{{"Rok", Int64.Type}})
+				in
+				    #"Changed Type2"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

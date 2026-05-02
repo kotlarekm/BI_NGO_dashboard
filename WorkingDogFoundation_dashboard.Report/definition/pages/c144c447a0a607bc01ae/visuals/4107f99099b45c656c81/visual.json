@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "4107f99099b45c656c81",
+  "position": {
+    "x": 20.425531914893618,
+    "y": 648.75379939209733,
+    "z": 21000,
+    "height": 63.221884498480243,
+    "width": 655.56231003039511,
+    "tabOrder": 20000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Dane pochodzą z początku roku, porównujemy wartość ekstrapolowaną, stąd mogą pochodzić duże minusy. Najlepiej byłoby porównywać te same okresy.",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "color": "#a1343c"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

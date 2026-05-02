@@ -1,0 +1,124 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 8,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 0
+          },
+          "nodeIndex": "working_dogs_foundation-dane_20",
+          "nodeLineageTag": "435e0b3e-9538-49ae-af2e-658c0ae1be6c",
+          "size": {
+            "height": 300,
+            "width": 340
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 466,
+            "y": 6
+          },
+          "nodeIndex": "Dane finansowe",
+          "nodeLineageTag": "78a9de20-0300-44aa-9d91-90fb021e0aad",
+          "size": {
+            "height": 277,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 827,
+            "y": 85
+          },
+          "nodeIndex": "Darczyńcy",
+          "nodeLineageTag": "c6037750-08c2-4083-a4ed-ed3a2dd60056",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 401,
+            "y": 389
+          },
+          "nodeIndex": "Koszty",
+          "nodeLineageTag": "def69610-2388-4c63-aedd-e890701eb1db",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1111,
+            "y": 206.5
+          },
+          "nodeIndex": "lokalizacje_wsparcia",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 0,
+            "y": 483.5
+          },
+          "nodeIndex": "paramters_for_cagr",
+          "nodeLineageTag": "adb7265c-02ba-460c-9ea9-e40a169ee49b",
+          "size": {
+            "height": 190,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 800,
+            "y": 359.75
+          },
+          "nodeIndex": "Nazwa_slicer",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 696,
+            "y": 517.75
+          },
+          "nodeIndex": "working_dogs_foundation-dane_2026",
+          "nodeLineageTag": "26816942-800a-48cc-ad92-523c0f3ff0c3",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

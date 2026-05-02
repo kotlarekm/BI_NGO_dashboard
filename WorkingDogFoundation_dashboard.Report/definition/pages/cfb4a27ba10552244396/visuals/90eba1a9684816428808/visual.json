@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "90eba1a9684816428808",
+  "position": {
+    "x": 894.44444444444446,
+    "y": 325.55555555555554,
+    "z": 17000,
+    "height": 144.44444444444443,
+    "width": 385.55555555555554,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Adopsiaki to niezwykły program prowadzony przez wspaniałych ludzi  🙂Wyjątkowa szansa dla wszystkich adopciaków. Dużo skorzystaliśmy z Amorem, wiele się nauczyliśmy pod kierunkiem Agaty i bardzo poprawiła nam się komunikacja. Dziękujemy!",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
